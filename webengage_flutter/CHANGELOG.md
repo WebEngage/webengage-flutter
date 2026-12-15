@@ -1,5 +1,11 @@
 ## CHANGE LOG
 
+### Version 2.1.1 (Dec 15, 2026)
+
+- **iOS:** now uses `webengage_flutter_ios` **2.1.1**. With Swift Package Manager, the minimum iOS version is now **15.0** (was 13.0), as required by `webengage-ios-sdk` 2.1.3 and later. CocoaPods is unchanged (iOS 13.0). See its changelog for details.
+- **Location:** `webengage_flutter_location` **1.1.1** makes the same change.
+- No Dart API changes. No Android changes.
+
 ### Version 2.1.0 (Nov 4, 2026)
 
 - **iOS:** now uses `webengage_flutter_ios` **2.1.0**, which adds WebEngage iOS SDK **7.x** support through Swift Package Manager (supported range `1.0.0 ..< 3.0.0`). See its changelog for details.

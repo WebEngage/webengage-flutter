@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'webengage_flutter_location'
-  s.version          = '1.1.0'
+  s.version          = '1.1.1'
   s.summary          = 'The plugin to add WebEngagae Location module in project.'
   s.description      = <<-DESC
 The plugin to add WebEngagae Location module in project.
