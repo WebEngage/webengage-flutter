@@ -12,7 +12,7 @@ Add the plugin to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  webengage_flutter_location: ^1.1.0
+  webengage_flutter_location: ^1.1.1
 ```
 
 Then run:
@@ -23,7 +23,7 @@ flutter pub get
 
 ## Requirements
 
-- iOS 13.0+
+- iOS 15.0+ (Swift Package Manager) / iOS 13.0+ (CocoaPods)
 - WebEngage iOS SDK 6.10.0+ (7.x supported)
 
 ## License

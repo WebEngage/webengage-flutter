@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "webengage_flutter_ios",
     platforms: [
-        .iOS("13.0")
+        .iOS("15.0")
     ],
     products: [
         .library(name: "webengage-flutter-ios", targets: ["webengage_flutter_ios"])
